@@ -17,3 +17,6 @@ This wiki page consists of the task schedule related to the final project
 | Sprint1      | Completed      | Harsh         |            |
 | Sprint2      | Completed      | Kushagra      |            |
 | Sprint3      | Completed      | Vaidehi       |            |
+
+## Markdown Reference
+[Markdown reference](https://github.com/adam-p/markdown-here/wiki/Markdown-Here-Cheatsheet)
