@@ -31,6 +31,7 @@ Intended hardware platforms for this project:
 **6.** ADC 
 
 # Open Source Projects
+* [ldd3](https://github.com/cu-ecen-5013/ldd3) repository will be used as a reference to implement the Linux device drivers
 
 # Previously used Contents
 **1.**	Multithreading using Posix threads
