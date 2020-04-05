@@ -11,6 +11,9 @@ We will be using the following set up:
 
 The future scope for this project could be in designing Inertial navigation of flights, autonomous vehicles, drones and robots using different sensors such as IMU, LIDARS instead of temperature sensor. With proper modeling and analysis, it could even be reduced to a two-sensor system.
 
+# Block Diagram
+![Block Diagram](https://github.com/cu-ecen-5013/final-project-HARSH1911RATHORE/blob/master/BLOCK%20DIAGRAM.JPG)
+
 # Target Build System
 We intend to use Buildroot as the bring up tool to generate Linux image on Beaglebone Black and Raspbian Linux image on Raspberry pi 3B+.
 
