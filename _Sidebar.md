@@ -1,1 +1,0 @@
-[Project Schedule](https://github.com/cu-ecen-5013/final-project-HARSH1911RATHORE/wiki/Schedule)
