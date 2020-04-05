@@ -33,6 +33,21 @@ Intended hardware platforms for this project:
 # Open Source Projects
 
 # Previously used Contents
+**1.**	Multithreading using Posix threads
+
+**2.**	Signal handlers
+
+**3.**	Posix Timer and Clocks
+
+**4.**	Inter-Process Communication- Socket Programming
+
+**5.**	Circular Buffer and Linked list
+
+**6.**	Char Device Drivers
+
+**7.**	aesdchar kernel module
+
+	
 
 # New Contents
 **1.**	Buildroot image for Beaglebone Black
