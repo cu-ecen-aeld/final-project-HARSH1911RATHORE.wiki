@@ -24,54 +24,54 @@ We intend to use Buildroot as the bring up tool to generate Linux image on Beagl
 # Hardware Platform
 Intended hardware platforms for this project:
 
-**1.** Beaglebone Black
+* Beaglebone Black
 
-**2.** Raspberry pi 3 B+
+* Raspberry pi 3 B+
 
-**3.** Arduino Mega
+* Arduino Mega
 
-**4.** Temperature sensors:
+* Temperature sensors:
 
-**5.** Communication protocols: UART, I2C, SPI.
+* Communication protocols: UART, I2C, SPI.
 
-**6.** ADC 
+* ADC 
 
 # Open Source Projects
 * [ldd3](https://github.com/cu-ecen-5013/ldd3) repository will be used as a reference to implement the Linux device drivers
 
 # Previously used Contents
-**1.**	Multithreading using Posix threads
+* Multithreading using Posix threads
 
-**2.**	Signal handlers
+* Signal handlers
 
-**3.**	Posix Timer and Clocks
+* Posix Timer and Clocks
 
-**4.**	Inter-Process Communication- Socket Programming
+* Socket Programming
 
-**5.**	Circular Buffer and Linked list
+* Circular Buffer and Linked list
 
-**6.**	Char Device Drivers
+* Char Device Drivers
 
-**7.**	aesdchar kernel module
+* aesdchar kernel module
 
 	
 
 # New Contents
-**1.**	Buildroot image for Beaglebone Black
+* Buildroot image for Beaglebone Black
 
-**2.**	Buildroot image for Raspberry Pi
+* Buildroot image for Raspberry Pi
 
-**3.**	Creating modules that interact with hardware
+* Creating modules that interact with hardware
 
-**4.**	UART driver for Raspberry Pi , Beaglebone and Arduino
+* UART driver for Raspberry Pi , Beaglebone and Arduino
 
-**5.**	I2C interface for raspberry Pi
+* I2C interface for raspberry Pi
 
-**6.**	SPI interface for Beaglebone
+* SPI interface for Beaglebone
 
-**7.**	ADC interface with Arduino
+* ADC interface with Arduino
 
-**8.**	IPC
+* IPC
 
 # Shared Material
 Presently no shared material with the class
