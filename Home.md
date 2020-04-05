@@ -71,7 +71,7 @@ Intended hardware platforms for this project:
 
 # Source Code Organization
 * [Project Overview](https://github.com/cu-ecen-5013/final-project-HARSH1911RATHORE/wiki)
-* [Project Schedule](https://github.com/cu-ecen-5013/final-project-HARSH1911RATHORE/wiki)
+* [Project Schedule](https://github.com/cu-ecen-5013/final-project-HARSH1911RATHORE/wiki/Project-Schedule)
 * [Harsh's Repository](https://github.com/cu-ecen-5013/final-project-HARSH1911RATHORE)
 * [Kushagra's Repository](https://github.com/cu-ecen-5013/final-project-Kushagra42)
 * [Vaidehi's Repository](https://github.com/cu-ecen-5013/final-project-Vaidehisalway)
