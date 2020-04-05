@@ -71,6 +71,7 @@ Intended hardware platforms for this project:
 **8.**	IPC
 
 # Shared Material
+Presently no shared material with the class
 
 # Source Code Organization
 * [Project Overview](https://github.com/cu-ecen-5013/final-project-HARSH1911RATHORE/wiki)
