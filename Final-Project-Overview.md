@@ -89,5 +89,5 @@ Presently no shared material with the class
 
 
 # Schedule Page
-* [Project Schedule](https://github.com/cu-ecen-5013/final-project-HARSH1911RATHORE/wiki)
+* [Project Schedule](https://github.com/cu-ecen-5013/final-project-HARSH1911RATHORE/wiki/Project-Schedule)
 
