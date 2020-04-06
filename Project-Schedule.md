@@ -12,11 +12,11 @@ This wiki page consists of the task schedule related to the final project
 **Blocked** - Issue containing detail of the task which is blocked, its link and DOD
 
 ## Project Progress 
-| **Goal**     | **Status**     | **Owner**     | Issue Link |
-|:------------:|:--------------:|:-------------:|:----------:|
-| Sprint1      | Completed      | Harsh         |            |
-| Sprint2      | Completed      | Kushagra      |            |
-| Sprint3      | Completed      | Vaidehi       |            |
+| **Goal**     | **Status**     | **Owner**     | **Issue Link**                |
+|:------------:|:--------------:|:-------------:|:-----------------------------:|
+| Sprint1      | Completed      | Harsh         | [Buildroot bringup for Rasp pi](https://github.com/cu-ecen-5013/final-project-HARSH1911RATHORE/issues)           |
+| Sprint2      | Completed      | Kushagra      | [Socket interface with local host](https://github.com/cu-ecen-5013/final-project-Kushagra42/issues/1)                      |
+| Sprint3      | Completed      | Vaidehi       | [Buildroot bringup for Beagle bone](https://github.com/cu-ecen-5013/final-project-Vaidehisalway/issues/1)           |
 
 ## Markdown Reference
 [Markdown reference](https://github.com/adam-p/markdown-here/wiki/Markdown-Here-Cheatsheet)
