@@ -34,7 +34,7 @@ Intended hardware platforms for this project:
 
 * [Raspberry pi buildroot setup](https://cellux.github.io/articles/diy-linux-with-buildroot-part-1/)
 
-* [Arduino Mega](https://www.theengineeringprojects.com/2018/06/introduction-to-arduino-mega-2560.html)
+* [Arduino Uno](https://www.arduino.cc/en/Guide/ArduinoUno)
 
 * Temperature sensors
 
