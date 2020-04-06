@@ -50,9 +50,7 @@ Intended hardware platforms for this project:
 
 * Socket Programming
 
-* Circular Buffer and Linked list
-
-* Char Device Drivers
+* Linked list
 
 * aesdchar kernel module
 
