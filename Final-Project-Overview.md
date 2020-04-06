@@ -74,7 +74,7 @@ Intended hardware platforms for this project:
 * IPC
 
 # Shared Material
-Presently no shared material with the class
+[Buildroot setup for Raspberry Pi](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Setting-up-Buildroot-for-Hardware-Builds)
 
 # Source Code Organization
 * [Project Overview](https://github.com/cu-ecen-5013/final-project-HARSH1911RATHORE/wiki)
