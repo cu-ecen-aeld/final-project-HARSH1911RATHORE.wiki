@@ -24,17 +24,19 @@ We intend to use Buildroot as the bring up tool to generate Linux image on Beagl
 # Hardware Platform
 Intended hardware platforms for this project:
 
-* [Beaglebone Black]()
+* [Beaglebone Black](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Beaglebone-Black-Hardware-Support)
 
-* [Raspberry pi 3 B+ using ](https://learn.sparkfun.com/tutorials/raspberry-pi-spi-and-i2c-tutorial/all)
+* [Beaglebone Black UART](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Enabling-UART-on-BeagleBone-Black)
+
+* [Raspberry pi](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Support)
+
+* [Raspberry pi i2c and SPI](https://learn.sparkfun.com/tutorials/raspberry-pi-spi-and-i2c-tutorial/all)
+
+* [Raspberry pi buildroot setup](https://cellux.github.io/articles/diy-linux-with-buildroot-part-1/)
 
 * Arduino Mega
 
-* Temperature sensors:
-
-* Communication protocols: UART, I2C, SPI.
-
-* ADC 
+* Temperature sensors
 
 # Open Source Projects
 * [ldd3](https://github.com/cu-ecen-5013/ldd3) repository will be used as a reference to implement the Linux device drivers
