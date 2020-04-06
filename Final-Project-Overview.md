@@ -75,6 +75,7 @@ Intended hardware platforms for this project:
 
 # Shared Material
 [Buildroot setup for Raspberry Pi](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Setting-up-Buildroot-for-Hardware-Builds)
+[Flashing generating image to SD card](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Flashing-Images-to-SDCard)
 
 # Source Code Organization
 * [Project Overview](https://github.com/cu-ecen-5013/final-project-HARSH1911RATHORE/wiki)
