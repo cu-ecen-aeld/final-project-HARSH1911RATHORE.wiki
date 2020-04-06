@@ -52,8 +52,6 @@ Intended hardware platforms for this project:
 
 * Linked list
 
-* aesdchar kernel module
-
 	
 
 # New Contents
