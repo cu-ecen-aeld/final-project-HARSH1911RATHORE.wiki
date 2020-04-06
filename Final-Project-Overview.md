@@ -42,6 +42,8 @@ Intended hardware platforms for this project:
 * [ldd3](https://github.com/cu-ecen-5013/ldd3) repository will be used as a reference to implement the Linux device drivers
 
 # Previously used Contents
+* Buildroot
+
 * Multithreading using Posix threads
 
 * Signal handlers
