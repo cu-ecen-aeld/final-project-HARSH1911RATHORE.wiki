@@ -3,13 +3,13 @@ This wiki page consists of the task schedule related to the final project
 
 ## Status
 
-**Completed** - Issue containing detail of the task and DOD
+**Completed** - :heavy_check_mark: Issue containing detail of the task and DOD
 
-**Not Started** - Issue containing detail of the task yet to be started and DOD
+**Not Started** - ❌ Issue containing detail of the task yet to be started and DOD
 
-**In progress** - Issue containing detail of the task which is in progress and DOD
+**In progress** - :heavy_plus_sign: Issue containing detail of the task which is in progress and DOD
 
-**Blocked** - Issue containing detail of the task which is blocked, its link and DOD
+**Blocked** - :red_circle: Issue containing detail of the task which is blocked, its link and DOD
 
 ## Project Progress 
 | **Goal**     | **Status**     | **Owner**     | **Issue Link**                |
