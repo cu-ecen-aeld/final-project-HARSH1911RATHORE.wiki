@@ -14,7 +14,7 @@ This wiki page consists of the task schedule related to the final project
 ## Project Progress 
 | **Goal**     | **Status**     | **Owner**     | **Issue Link**                |
 |:------------:|:--------------:|:-------------:|:-----------------------------:|
-| Sprint1      | :heavy_plus_sign:      | Harsh         | [Buildroot bringup for Rasp pi](https://github.com/cu-ecen-5013/final-project-HARSH1911RATHORE/issues)           |
+| Sprint1      | :heavy_check_mark:      | Harsh         | [Buildroot bringup for Rasp pi](https://github.com/cu-ecen-5013/final-project-HARSH1911RATHORE/issues)           |
 | Sprint2      | :heavy_plus_sign:       | Kushagra      | [Socket interface with local host](https://github.com/cu-ecen-5013/final-project-Kushagra42/issues/1)                      |
 | Sprint3      | :heavy_plus_sign:     | Vaidehi       | [Buildroot bringup for Beagle bone](https://github.com/cu-ecen-5013/final-project-Vaidehisalway/issues/1)           |
 
