@@ -20,6 +20,7 @@ This wiki page consists of the task schedule related to the final project
 | Sprint2      | ❌      | Harsh         | [UART Setup for raspi](https://github.com/cu-ecen-5013/final-project-HARSH1911RATHORE/issues)           |
 | Sprint2      | ❌      | Kushargra         |           |
 | Sprint2      | ❌      | Vaidehi         |           |
+
 No Blockers currently in the project
 
 ## Markdown Reference
