@@ -18,8 +18,8 @@ This wiki page consists of the task schedule related to the final project
 | Sprint1      | :heavy_plus_sign:       | Kushagra      | [Socket interface with local host](https://github.com/cu-ecen-5013/final-project-Kushagra42/issues/1)                      |
 | Sprint1      | :heavy_plus_sign:     | Vaidehi       | [Buildroot bringup for Beagle bone](https://github.com/cu-ecen-5013/final-project-Vaidehisalway/issues/1)           |
 | Sprint2      | ❌      | Harsh         | [UART Setup for raspi](https://github.com/cu-ecen-5013/final-project-HARSH1911RATHORE/issues)           |
-| Sprint2      | ❌      | Kushargra         |           |
-| Sprint2      | ❌      | Vaidehi         |           |
+| Sprint2      | ❌      | Kushargra         |   []        |
+| Sprint2      | ❌      | Vaidehi         |   [UART Driver for beaglebone]()        |
 
 No Blockers currently in the project
 
