@@ -15,13 +15,13 @@ This wiki page consists of the task schedule related to the final project
 | **Goal**     | **Status**     | **Owner**     | **Issue Link**                |
 |:------------:|:--------------:|:-------------:|:-----------------------------:|
 | Sprint1      | :heavy_check_mark:      | Harsh         | [Buildroot bringup for Rasp pi](https://github.com/cu-ecen-5013/final-project-HARSH1911RATHORE/issues)           |
-| Sprint1      | :heavy_plus_sign:       | Kushagra      | [Socket interface with local host](https://github.com/cu-ecen-5013/final-project-Kushagra42/issues/1)                      |
-| Sprint1      | :heavy_plus_sign:     | Vaidehi       | [Buildroot bringup for Beagle bone](https://github.com/cu-ecen-5013/final-project-Vaidehisalway/issues/1)           |
+| Sprint1      | :heavy_check_mark:       | Kushagra      | [Socket interface with local host](https://github.com/cu-ecen-5013/final-project-Kushagra42/issues/1)                      |
+| Sprint1      | :heavy_check_mark:    | Vaidehi       | [Buildroot bringup for Beagle bone](https://github.com/cu-ecen-5013/final-project-Vaidehisalway/issues/1)           |
 | Sprint2      | ❌      | Harsh         | [UART Setup for raspi](https://github.com/cu-ecen-5013/final-project-HARSH1911RATHORE/issues)           |
 | Sprint2      | ❌      | Harsh         | [i2c driver setup](https://github.com/cu-ecen-5013/final-project-HARSH1911RATHORE/issues)           |
-| Sprint2      | ❌      | Kushargra         |   [Temperature sensor tmp35 interface ] (https://github.com/cu-ecen-5013/final-project-Kushagra42/issues/2)       |
-| Sprint2      | ❌      | Kushargra         |   [UART Driver for arduino ] (https://github.com/cu-ecen-5013/final-project-Kushagra42/issues/2)       |
-| Sprint2      | ❌      | Kushargra         |   [SPI driver for beaglebone ] (https://github.com/cu-ecen-5013/final-project-Kushagra42/issues/2)       |
+| Sprint2      | ❌      | Kushargra         |   [Temperature sensor tmp35 interface ](https://github.com/cu-ecen-5013/final-project-Kushagra42/issues/2)       |
+| Sprint2      | ❌      | Kushargra         |   [UART Driver for arduino ](https://github.com/cu-ecen-5013/final-project-Kushagra42/issues/2)       |
+| Sprint2      | ❌      | Kushargra         |   [SPI driver for beaglebone ](https://github.com/cu-ecen-5013/final-project-Kushagra42/issues/2)       |
 | Sprint2      | ❌      | Vaidehi         |   [UART Driver for beaglebone](https://github.com/cu-ecen-5013/final-project-Vaidehisalway/issues/2)        |
 
 No Blockers currently in the project
