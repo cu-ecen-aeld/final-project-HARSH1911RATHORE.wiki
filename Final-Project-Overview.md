@@ -7,7 +7,7 @@ The stated project intends to deal with making a fault-tolerant system and its d
 
 We will be using the following set up:
 
-**1. System 1:**  Raspberry pi 3 B+ with Buildroot image, interfaced using I2C to a temperature sensor and transmitting data via UART to the System 3.
+**1. System 1:**  Raspberry pi 3 B+ with Buildroot Linux image, interfaced using I2C to a temperature sensor and transmitting data via UART to the System 3.
 
 **2. System 2:** Arduino, using AVR enhanced RISC architecture and C/C++, interfaced using ADC to a temperature sensor and transmitting data via UART to the System 3.
 
@@ -18,7 +18,7 @@ The future scope for this project could be in designing Inertial navigation of f
 
 
 # Target Build System
-We intend to use Buildroot as the bring up tool to generate Linux image on Beaglebone Black and Buildroot image on Raspberry pi 3B+.
+We intend to use Buildroot as the bring up tool to generate Linux image on Beaglebone Black and Buildroot Linux image on Raspberry pi 3B+.
 
 
 # Hardware Platform
