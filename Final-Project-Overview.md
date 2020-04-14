@@ -18,7 +18,7 @@ The future scope for this project could be in designing Inertial navigation of f
 
 
 # Target Build System
-We intend to use Buildroot as the bring up tool to generate Linux image on Beaglebone Black and Raspbian Linux image on Raspberry pi 3B+.
+We intend to use Buildroot as the bring up tool to generate Linux image on Beaglebone Black and Buildroot image on Raspberry pi 3B+.
 
 
 # Hardware Platform
