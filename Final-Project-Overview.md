@@ -7,7 +7,7 @@ The stated project intends to deal with making a fault-tolerant system and its d
 
 We will be using the following set up:
 
-**1. System 1:**  Raspberry pi 3 B+ with Raspbian and python, interfaced using I2C to a temperature sensor and transmitting data via UART to the System 3.
+**1. System 1:**  Raspberry pi 3 B+ with Buildroot image, interfaced using I2C to a temperature sensor and transmitting data via UART to the System 3.
 
 **2. System 2:** Arduino, using AVR enhanced RISC architecture and C/C++, interfaced using ADC to a temperature sensor and transmitting data via UART to the System 3.
 
@@ -39,7 +39,7 @@ Intended hardware platforms for this project:
 * Temperature sensors
 
 # Open Source Projects
-* [ldd3](https://github.com/cu-ecen-5013/ldd3) repository will be used as a reference to implement the Linux device drivers
+ N/A
 
 # Previously used Contents
 * Buildroot
