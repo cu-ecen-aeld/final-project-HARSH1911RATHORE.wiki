@@ -27,7 +27,7 @@ This wiki page consists of the task schedule related to the final project
 | Sprint3      | ❌      | Harsh         | []()           |
 | Sprint3      | ❌     | Kushargra         |   [SPI driver for beaglebone ](https://github.com/cu-ecen-5013/final-project-Kushagra42/issues/2)       |
 | Sprint3      | ❌      | Kushargra         |   [SPI driver for beaglebone ](https://github.com/cu-ecen-5013/final-project-Kushagra42/issues/2)       |
-| Sprint3      | ❌      | Vaidehi         |   [UART Driver for beaglebone](https://github.com/cu-ecen-5013/final-project-Vaidehisalway/issues/2)        |
+| Sprint3      | ❌      | Vaidehi         |   [Synchronize the data from the 3 sensors](https://github.com/cu-ecen-5013/final-project-Vaidehisalway/issues/3)        |
 
 No Blockers currently in the project
 
