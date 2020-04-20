@@ -23,6 +23,11 @@ This wiki page consists of the task schedule related to the final project
 | Sprint2      | :heavy_check_mark:      | Kushargra         |   [UART Driver for arduino ](https://github.com/cu-ecen-5013/final-project-Kushagra42/issues/2)       |
 | Sprint2      | :heavy_check_mark:      | Kushargra         |   [SPI driver for beaglebone ](https://github.com/cu-ecen-5013/final-project-Kushagra42/issues/2)       |
 | Sprint2      | :heavy_check_mark:      | Vaidehi         |   [UART Driver for beaglebone](https://github.com/cu-ecen-5013/final-project-Vaidehisalway/issues/2)        |
+| Sprint3      | ❌      | Harsh         | []()           |
+| Sprint3      | ❌      | Harsh         | []()           |
+| Sprint3      | ❌     | Kushargra         |   [SPI driver for beaglebone ](https://github.com/cu-ecen-5013/final-project-Kushagra42/issues/2)       |
+| Sprint3      | ❌      | Kushargra         |   [SPI driver for beaglebone ](https://github.com/cu-ecen-5013/final-project-Kushagra42/issues/2)       |
+| Sprint3      | ❌      | Vaidehi         |   [UART Driver for beaglebone](https://github.com/cu-ecen-5013/final-project-Vaidehisalway/issues/2)        |
 
 No Blockers currently in the project
 
