@@ -7,7 +7,7 @@ Comparison mode: In this mode sensor readings are compared with each other in va
 Reference mode:In this mode one of the three sensors is taken as a reference sensor and readings from other two sensors are compared with the reference in order for them to be correct. This mode especially can be used when one of the sensors is very reliable and the other sensors are not so much.
 Statistic mode: In this mode, an average of all the reading from the sensors which are within a range is taken as the final reading which is then sent to the server. 
 # Block Diagram
-![Block Diagram](https://github.com/cu-ecen-5013/final-project-HARSH1911RATHORE/blob/master/BLOCK%20DIAGRAM.JPG)
+![Block Diagram](https://github.com/cu-ecen-5013/final-project-HARSH1911RATHORE/blob/master/Block%20diagram.PNG)
 
 We have used the following set up:
 
