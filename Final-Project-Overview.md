@@ -50,7 +50,7 @@ Intended hardware platforms for this project:
 
 * Signal handlers
 
-* Posix Timer and Clocks
+* Clocks
 
 * Socket Programming
 
