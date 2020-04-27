@@ -25,7 +25,7 @@ This wiki page consists of the task schedule related to the final project
 | Sprint2      | :heavy_check_mark:      | Vaidehi         |   [UART Driver for beaglebone](https://github.com/cu-ecen-5013/final-project-Vaidehisalway/issues/2)        |
 | Sprint3      | :heavy_check_mark:      | Harsh         | [Able to send updated temp values with proper timing](https://github.com/cu-ecen-5013/final-project-HARSH1911RATHORE/issues/3)           |
 | Sprint3      | :heavy_check_mark:     | Kushargra         |   [Display data on host machine ](https://github.com/cu-ecen-5013/final-project-Kushagra42/issues/3)       |
-| Sprint3      | :heavy_check_mark:     | Kushargra         |   [Interface i2c based sensor with Beaglebone black with sensor calibration ](https://github.com/cu-ecen-5013/final-project-Kushagra42/issues/4)       |
+| Sprint3      | :heavy_check_mark:     | Kushargra         |   [Interface i2c based sensor with Beaglebone black with sensor calibration ](https://github.com/cu-ecen-5013/final-project-Kushagra42/issues/5)       |
 | Sprint3      |:heavy_check_mark:      | Vaidehi         |   [Synchronize the data from the 3 sensors](https://github.com/cu-ecen-5013/final-project-Vaidehisalway/issues/3)        |
 | Sprint3      | :heavy_check_mark:     | Vaidehi         |   [Implement sensor data comparison modes](https://github.com/cu-ecen-5013/final-project-Vaidehisalway/issues/4)        |
 
