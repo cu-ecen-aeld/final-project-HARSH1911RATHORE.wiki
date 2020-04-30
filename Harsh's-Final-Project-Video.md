@@ -2,7 +2,7 @@
 This page provides an overview of Harsh's contribution to the AESD Final Project (Spring 2020) - Sensor Fault-tolerant and detection system
 
 ## *Video Outline*
-Click on the link to view the video: [GGOGLE DRIVE LINK](https://drive.google.com/drive/u/1/folders/1Uyc1pF5sX5DbAqE8rXqUZzr_hQ7YSOA2)
+Click on the link to view the video: [GOOGLE DRIVE LINK](https://drive.google.com/drive/u/1/folders/1Uyc1pF5sX5DbAqE8rXqUZzr_hQ7YSOA2)
 
 ## *The video demonstrates:*
 Challenges
