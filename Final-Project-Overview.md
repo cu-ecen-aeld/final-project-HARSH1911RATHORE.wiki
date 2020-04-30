@@ -90,6 +90,8 @@ Intended hardware platforms for this project:
 #### Kushagra: SPI driver on BBB, Socket implementation, Arduino ADC and UART interface, Integration and testing
 #### Vaidehi: Buildroot set-up for Beaglebone, UART driver on BBB, Multithreading, Integration, and Testing
 
+# Student Video Demos
+* [HARSH'S VIDEO OUTLINE LINK](https://github.com/cu-ecen-5013/final-project-HARSH1911RATHORE/wiki/Harsh's-Final-Project-Video)
 
 # Schedule Page
 * [Project Schedule](https://github.com/cu-ecen-5013/final-project-HARSH1911RATHORE/wiki/Project-Schedule)
