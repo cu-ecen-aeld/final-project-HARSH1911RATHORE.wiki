@@ -19,7 +19,7 @@ Challenges faced during the course of the project:
 
 * I faced challenge to read and write to get updated values from the sensor
 
-* Building a buildroot image for raspberry pi to get the i2c tools and i2c dev structure was a challenge, which needed to be updated by enabling busybox binaries and busYbox packages, also enabling i2c tools from the Linux menuconfig
+* Building a buildroot image for raspberry pi to get the i2c tools and i2c dev structure was a challenge, which needed to be updated by enabling busybox binaries and busybox packages, also enabling i2c tools from the Linux menuconfig
 
 * Testing the Uart loopback on raspberry pi was tough which involved setting appropriate flags and bringing the connection without reading any garbage values.
 
@@ -28,4 +28,4 @@ Uart communication between different boards.
 Synchronization of data from being read and transmitted
 Interfacing the sensor 
 Understanding the various tools and methods to build a necessary image for the Raspberry pi
-UART Communication Setup on TIVA and Loop Back.
+
