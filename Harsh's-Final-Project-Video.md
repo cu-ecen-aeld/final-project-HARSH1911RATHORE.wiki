@@ -24,7 +24,10 @@ Challenges faced during the course of the project:
 
 # *Lessons Learned*
 Uart communication between different boards.
+
 Synchronization of data from being read and transmitted
-Interfacing the sensor 
+
+Interfacing the sensor to the other boards and sensor and synchronizing their operation
+
 Understanding the various tools and methods to build a necessary image for the Raspberry pi
 
