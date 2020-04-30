@@ -7,7 +7,9 @@ Click on the link to view the video:
 ## *The video demonstrates:*
 Challenges
 I2c based temperature sensor acquisition
+
 Using buildroot to build an image for Raspberry pi 
+
 Uart based communication from raspberry pi to beaglebone
 
 # *Challenges*
