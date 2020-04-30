@@ -24,4 +24,3 @@ Challenges faced during development:
 * Inter board communication using UART. 
 
 
-##Lessons Learned
