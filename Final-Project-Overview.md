@@ -92,6 +92,8 @@ Intended hardware platforms for this project:
 
 # Student Video Demos
 * [HARSH'S VIDEO OUTLINE LINK](https://github.com/cu-ecen-5013/final-project-HARSH1911RATHORE/wiki/Harsh's-Final-Project-Video)
+* [KUSHAGRA'S VIDEO OUTLINE LINK](https://github.com/cu-ecen-5013/final-project-HARSH1911RATHORE/wiki/Kushagra's-Final-Project-Video)
+* [VAIDEHI'S VIDEO OUTLINE LINK](https://github.com/cu-ecen-5013/final-project-HARSH1911RATHORE/wiki/Vaidehi's-Final-Project-Video)
 
 # Schedule Page
 * [Project Schedule](https://github.com/cu-ecen-5013/final-project-HARSH1911RATHORE/wiki/Project-Schedule)
