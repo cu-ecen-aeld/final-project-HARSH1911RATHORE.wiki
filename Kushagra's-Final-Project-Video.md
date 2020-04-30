@@ -1,7 +1,7 @@
-**Overview**
+#**Overview**
 This page provides the an overview of Kushagra's contribution to AESD project(Spring2020), "Sensor Fault Tolerant and Detection System".
 
-**Video Outline**
+#**Video Outline**
 link to the video
 
 The video demonstrates
@@ -11,13 +11,13 @@ The video demonstrates
 * Showing the User modes to choose from to compare sensor readings
 * Displaying comparison data on server(PC) using socket
 
-**Challenges**
+#**Challenges**
 
 Challenges faced during development:
 * Interfacing SPI sensor with Beaglebone Black
 * Calibrating the I2C sensor on Beaglebone Black
 
-**Lessons Learned**
+#**Lessons Learned**
 * Got to learn about enabling hardware on Beaglebone and patch generation process for SPI
 * Interfacing I2C based sensor on Beaglebone Black
 * Communication through socket to send the compared sensor data
