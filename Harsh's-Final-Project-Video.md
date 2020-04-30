@@ -15,13 +15,13 @@ Uart based communication from raspberry pi to beaglebone
 # *Challenges*
 Challenges faced during the course of the project:
 
-Interfacing the sensor (temperature sensor) was a big challenge when running in continuous mode to get updated temperature values.
+* Interfacing the sensor (temperature sensor) was a big challenge when running in continuous mode to get updated temperature values.
 
- I faced challenge to read and write to get updated values from the sensor
+* I faced challenge to read and write to get updated values from the sensor
 
-Building a buildroot image for raspberry pi to get the i2c tools and i2c dev structure was a challenge, which needed to be updated by enabling busybox binaries and buysbox packages, also enabling i2c tools from the Linux menuconfig
+* Building a buildroot image for raspberry pi to get the i2c tools and i2c dev structure was a challenge, which needed to be updated by enabling busybox binaries and busYbox packages, also enabling i2c tools from the Linux menuconfig
 
-Testing the Uart loopback on raspberry pi was tough which involved setting appropriate flags and bringing the connection without reading any garbage values.
+* Testing the Uart loopback on raspberry pi was tough which involved setting appropriate flags and bringing the connection without reading any garbage values.
 
 # *Lessons Learned*
 Uart communication between different boards.
