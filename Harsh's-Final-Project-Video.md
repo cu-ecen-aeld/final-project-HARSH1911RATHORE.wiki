@@ -1,22 +1,25 @@
-## Overview
+## *Overview*
 This page provides an overview of Harsh's contribution to the AESD Final Project (Spring 2020) - Sensor Fault-tolerant and detection system
 
-## Video Outline
+## *Video Outline*
 Click on the link to view the video:
 
-## The video demonstrates:
+## *The video demonstrates:*
 Challenges
-Inter-Board Communication between Beagle Bone Black and Texas Instruments TIVA Board.
-Interfacing the Ambient Light Sensor with Beagle Bone Black.
-Using socket communication to log data on the client side.
-Challenges
+I2c based temperature sensor acquisition
+Using buildroot to build an image for Raspberry pi 
+Uart based communication from raspberry pi to beaglebone
+
+# *Challenges*
 Challenges faced during the course of the project:
 
-While interfacing the sensors (humidity and ambient light sensor) using I2C on the Beagle Bone, I faced a challenge of how to write/read data from the sensor.
-Testing UART Loop Back on TIVA, and then communicating between two TIVA Boards.
-Figuring out how Server-Client communication takes place in final integration.
-Lessons Learned
+Interfacing the sensor (temperature sensor) was a big challenge when running in continuous mode to get updated temperature values. I faced challenge to read and write to get updated values from the sensor
+Building a buildroot image for raspberry pi to get the i2c tools and i2c dev structure was a challenge, which needed to be updated by enabling busybox binaries and buysbox packages, also enabling i2c tools from the Linux menuconfig
+Testing the Uart loopback on raspberry pi was tough which involved setting appropriate flags and bringing the connection without reading any garbage values.
+
+# *Lessons Learned*
+Uart communication between different boards.
+Synchronization of data from being read and transmitted
+Interfacing the sensor 
+Understanding the various tools and methods to build a necessary image for the Raspberry pi
 UART Communication Setup on TIVA and Loop Back.
-Inter-Board Communication using UART.
-Interfacing Peripherals with BeagleBone Black.
-Using Mutex and Semaphores in FreeRTOS.
